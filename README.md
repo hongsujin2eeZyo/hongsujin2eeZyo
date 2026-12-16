@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2EB,50:D9C2F0,100:A6C1EE&height=200&section=header&text=Sujin%20Hong&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Frontend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=22&duration=3500&pause=1200&color=9D7FC9&center=true&vCenter=true&width=560&lines=%EC%82%AC%EC%9A%A9%EC%9E%90+%EA%B2%BD%ED%97%98%EB%B6%80%ED%84%B0+%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%9D%98+%ED%9D%90%EB%A6%84%EA%B9%8C%EC%A7%80;%EA%B3%A0%EB%AF%BC%ED%95%98%EB%8A%94+%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%99%8D%EC%88%98%EC%A7%84%EC%9E%85%EB%8B%88%EB%8B%A4+%F0%9F%91%BE" alt="사용자 경험부터 데이터의 흐름까지 고민하는 프론트엔드 개발자"/>
+### 사용자 경험부터 데이터의 흐름까지 고민하는 프론트엔드 개발자
 
 React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 서버 상태와 전역 상태가 안정적으로 흐르는 구조를 고민합니다.<br>
