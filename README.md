@@ -42,10 +42,8 @@ React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=hongsujin2eeZyo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2E3A59&title_color=D6C7E8&icon_color=B79CD6&text_color=E3E6EE&ring_color=B79CD6" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hongsujin2eeZyo&layout=compact&hide_border=true&bg_color=2E3A59&title_color=D6C7E8&text_color=E3E6EE" height="165"/>
-
-<img src="https://streak-stats.demolab.com?user=hongsujin2eeZyo&hide_border=true&background=2E3A59&ring=B79CD6&fire=C9A0DC&currStreakNum=E3E6EE&currStreakLabel=D6C7E8&sideNums=E3E6EE&sideLabels=D6C7E8&dates=A9B1C6&stroke=4A5578" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hongsujin2eeZyo&layout=compact&hide_border=true&bg_color=00000000&title_color=6B4C7A&text_color=5A6378&card_width=320" height="150"/>
+<img src="https://streak-stats.demolab.com?user=hongsujin2eeZyo&hide_border=true&background=00000000&ring=6B4C7A&fire=8A6AA3&currStreakNum=3B4A6B&currStreakLabel=6B4C7A&sideNums=3B4A6B&sideLabels=6B4C7A&dates=8A90A3&stroke=C9C3D6" height="150"/>
 
 <br><br>
 
