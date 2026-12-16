@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2EB,50:D9C2F0,100:A6C1EE&height=200&section=header&text=Sujin%20Hong&fontSize=56&fontColor=FFFFFF&fontAlignY=36&desc=Frontend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3A59,100:6B4C7A&height=200&section=header&text=Sujin%20Hong&fontSize=56&fontColor=ECE8F2&fontAlignY=36&desc=Frontend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
 
 ### 사용자 경험부터 데이터의 흐름까지 고민하는 프론트엔드 개발자
 
@@ -10,8 +10,8 @@ React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 
 <br>
 
-<a href="mailto:hong266770@gmail.com"><img src="https://img.shields.io/badge/Email-hong266770@gmail.com-F7C6D9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://faint-dibble-9e5.notion.site/Frontend-Developer-438c8b106ce7819e9eb7d87c6b88eb87"><img src="https://img.shields.io/badge/Notion-Portfolio-B8A9E3?style=for-the-badge&logo=notion&logoColor=white"/></a>
+<a href="mailto:hong266770@gmail.com"><img src="https://img.shields.io/badge/Email-hong266770@gmail.com-3B4A6B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://faint-dibble-9e5.notion.site/Frontend-Developer-438c8b106ce7819e9eb7d87c6b88eb87"><img src="https://img.shields.io/badge/Notion-Portfolio-6B4C7A?style=for-the-badge&logo=notion&logoColor=white"/></a>
 
 <br><br>
 
@@ -42,10 +42,10 @@ React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=hongsujin2eeZyo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=FFF7FB&title_color=9D7FC9&icon_color=F4A6C6&text_color=5B5B6E&ring_color=A6C1EE" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hongsujin2eeZyo&layout=compact&hide_border=true&bg_color=FFF7FB&title_color=9D7FC9&text_color=5B5B6E" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=hongsujin2eeZyo&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=2E3A59&title_color=D6C7E8&icon_color=B79CD6&text_color=E3E6EE&ring_color=B79CD6" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hongsujin2eeZyo&layout=compact&hide_border=true&bg_color=2E3A59&title_color=D6C7E8&text_color=E3E6EE" height="165"/>
 
-<img src="https://streak-stats.demolab.com?user=hongsujin2eeZyo&hide_border=true&background=FFF7FB&ring=A6C1EE&fire=F4A6C6&currStreakNum=9D7FC9&currStreakLabel=9D7FC9&sideNums=5B5B6E&sideLabels=5B5B6E&dates=8E8E9E&stroke=E9DDF5" height="165"/>
+<img src="https://streak-stats.demolab.com?user=hongsujin2eeZyo&hide_border=true&background=2E3A59&ring=B79CD6&fire=C9A0DC&currStreakNum=E3E6EE&currStreakLabel=D6C7E8&sideNums=E3E6EE&sideLabels=D6C7E8&dates=A9B1C6&stroke=4A5578" height="165"/>
 
 <br><br>
 
@@ -70,6 +70,6 @@ React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A6C1EE,50:D9C2F0,100:FBC2EB&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4C7A,100:2E3A59&height=110&section=footer" width="100%"/>
 
 </div>
