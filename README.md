@@ -47,10 +47,6 @@ React와 TypeScript로 화면을 만들고, TanStack Query와 Zustand로<br>
 🦁 **멋쟁이사자처럼 13기** 프론트엔드 수료 (2025.03 – 2025.12)<br>
 🤖 **KT 에이블스쿨 AI 트랙** 교육 중 (2026.09 – 2027.02)
 
-### 📄 Certifications
-
-**SQLD** · **AICE Associate**
-
 ### 🎓 Education
 
 **인하대학교 컴퓨터공학과** (2023 입학 · 2028.02 졸업 예정)
