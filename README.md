@@ -1,40 +1,21 @@
-<div align="center">
+## 홍수진 · Frontend Developer
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3A59,100:6B4C7A&height=200&section=header&text=Sujin%20Hong&fontSize=56&fontColor=ECE8F2&fontAlignY=36&desc=Frontend%20Developer&descSize=20&descAlignY=58&animation=fadeIn" width="100%"/>
-
-### 사용자 경험부터 데이터의 흐름까지 고민하는 프론트엔드 개발자
-
+사용자 경험부터 데이터의 흐름까지 고민하는 프론트엔드 개발자입니다.<br>
 React · TypeScript로 화면을 만들고, 서버 상태가 안정적으로 흐르는 구조를 고민합니다.
 
-<br>
-
-<a href="mailto:hong266770@gmail.com"><img src="https://img.shields.io/badge/Email-hong266770@gmail.com-3B4A6B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://flood-jin.tistory.com/"><img src="https://img.shields.io/badge/Tistory-flood--jin-6B4C7A?style=for-the-badge&logo=tistory&logoColor=white"/></a>
-
-<br><br>
-
-### 🛠 Tech Stack
-
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white"/> <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+📮 [hong266770@gmail.com](mailto:hong266770@gmail.com)　·　✍️ [flood-jin.tistory.com](https://flood-jin.tistory.com/)
 
 <br>
 
-### 📊 GitHub Stats
+### Tech Stack
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hongsujin2eeZyo&layout=compact&hide_border=true&bg_color=00000000&title_color=6B4C7A&text_color=5A6378&card_width=320" height="150"/>
-<img src="https://streak-stats.demolab.com?user=hongsujin2eeZyo&hide_border=true&background=00000000&ring=6B4C7A&fire=8A6AA3&currStreakNum=3B4A6B&currStreakLabel=6B4C7A&sideNums=3B4A6B&sideLabels=6B4C7A&dates=8A90A3&stroke=C9C3D6" height="150"/>
-
-<br><br>
-
-### 🎓 Education & Activities
-
-**인하대학교 컴퓨터공학과** (2023 입학 · 2028.02 졸업 예정)<br>
-🦁 **멋쟁이사자처럼 13기** 프론트엔드 수료 (2025.03 – 2025.12)<br>
-🌱 **UMC 9기** Web 시니어 챌린저 수료 (2025.09 – 2026.02)<br>
-🤖 **KT 에이블스쿨 AI 트랙** 교육 중 (2026.09 – 2027.02)
+`React` `TypeScript` `TanStack Query` `Zustand` `Tailwind CSS`
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B4C7A,100:2E3A59&height=110&section=footer" width="100%"/>
+### Education & Activities
 
-</div>
+- **인하대학교 컴퓨터공학과** · 2023 입학 · 2028.02 졸업 예정
+- **멋쟁이사자처럼 13기** 프론트엔드 수료 · 2025.03 – 2025.12
+- **UMC 9기** Web 시니어 챌린저 수료 · 2025.09 – 2026.02
+- **KT 에이블스쿨 AI 트랙** 교육 중 · 2026.09 – 2027.02
