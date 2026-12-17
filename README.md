@@ -17,7 +17,7 @@ React · TypeScript로 화면을 만들고, 서버 상태가 안정적으로 흐
 
 ### 🛠 Tech Stack
 
-<img src="https://img.shields.io/badge/React-2E3A59?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-2E3A59?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/TanStack%20Query-2E3A59?style=flat-square&logo=reactquery&logoColor=white"/> <img src="https://img.shields.io/badge/Zustand-2E3A59?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-2E3A59?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-2E3A59?style=flat-square&logo=react&logoColor=white"/> <img src="https://img.shields.io/badge/TypeScript-2E3A59?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-2E3A59?style=flat-square&logo=javascript&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind%20CSS-2E3A59?style=flat-square&logo=tailwindcss&logoColor=white"/>
 
 <br>
 
