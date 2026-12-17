@@ -10,8 +10,8 @@ React · TypeScript로 화면을 만들고, 서버 상태가 안정적으로 흐
 
 <br>
 
-<a href="mailto:hong266770@gmail.com"><img src="https://img.shields.io/badge/Email-hong266770@gmail.com-3B4A6B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://flood-jin.tistory.com/"><img src="https://img.shields.io/badge/Tistory-flood--jin-6B4C7A?style=for-the-badge&logo=tistory&logoColor=white"/></a>
+<a href="mailto:hong266770@gmail.com"><img src="https://img.shields.io/badge/Email-3B4A6B?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://flood-jin.tistory.com/"><img src="https://img.shields.io/badge/Tistory-6B4C7A?style=for-the-badge&logo=tistory&logoColor=white"/></a>
 
 <br><br>
 
